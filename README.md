@@ -286,11 +286,11 @@
 <!-- Auto-synced from the Medium RSS feed by .github/workflows/blog-posts.yml.
      Anything between the markers below is overwritten — edit the workflow, not this list. -->
 
-<!-- BLOG-POST-LIST:START -->- [How to Fix “GH006: Protected Branch Update Failed” in GitHub Actions](https://medium.com/@khawaja.muhammad.mushood/how-to-fix-gh006-protected-branch-update-failed-in-github-actions-1cb1ae1d4402?source=rss-bcf286208892------2) &nbsp;<sub>Dec 28, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Before You Rewrite Your Node.js Backend in Go or Rust, Measure This](https://medium.com/@khawaja.muhammad.mushood/before-you-rewrite-your-node-js-backend-in-go-or-rust-measure-this-18b5cb259ee7?source=rss-bcf286208892------2) &nbsp;<sub>Dec 29, 2026</sub>
+- [How to Fix “GH006: Protected Branch Update Failed” in GitHub Actions](https://medium.com/@khawaja.muhammad.mushood/how-to-fix-gh006-protected-branch-update-failed-in-github-actions-1cb1ae1d4402?source=rss-bcf286208892------2) &nbsp;<sub>Dec 28, 2026</sub>
 - [Fix “context_length_exceeded” in Node.js: Count Tokens First](https://medium.com/@khawaja.muhammad.mushood/fix-context-length-exceeded-in-node-js-count-tokens-first-f6d1deda2798?source=rss-bcf286208892------2) &nbsp;<sub>Nov 8, 2026</sub>
 - [Prompt Injection in RAG: Defenses That Hold in Node.js](https://medium.com/@khawaja.muhammad.mushood/prompt-injection-in-rag-defenses-that-hold-in-node-js-7824490d3423?source=rss-bcf286208892------2) &nbsp;<sub>Nov 8, 2026</sub>
 - [Fix “Missing parameter name at index 1” in Express 5](https://medium.com/@khawaja.muhammad.mushood/fix-missing-parameter-name-at-index-1-in-express-5-2a497d2af6b3?source=rss-bcf286208892------2) &nbsp;<sub>Nov 8, 2026</sub>
-- [Fix “sorry, too many clients already” in Postgres and Node.js](https://medium.com/@khawaja.muhammad.mushood/fix-sorry-too-many-clients-already-in-postgres-and-node-js-7f1988654b51?source=rss-bcf286208892------2) &nbsp;<sub>Nov 8, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <div align="right"><sub><a href="https://medium.com/@khawaja.muhammad.mushood">→ All posts on Medium</a></sub></div>
